@@ -55,15 +55,19 @@ def predict():
             
             # Make prediction
             predictions = model.predict(img_array, verbose=0)
-            predicted_class = np.argmax(predictions[0])
+            predicted_class = int(np.argmax(predictions[0]))
             confidence = float(predictions[0][predicted_class])
-            
+            confidence_pct = confidence * 100.0
+            # clamp to 0-100 to avoid invalid CSS widths
+            confidence_pct = min(max(confidence_pct, 0.0), 100.0)
             result = {
                 'prediction': CLASS_NAMES[predicted_class],
-                'confidence': f'{confidence * 100:.2f}%',
+                # numeric percentage for styling (e.g. width) and a formatted text for display
+                'confidence': confidence_pct,
+                'confidence_text': f'{confidence_pct:.2f}%',
                 'image_file': filename
             }
-            
+
             return render_template('result.html', **result)
         
         except Exception as e:

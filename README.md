@@ -10,12 +10,12 @@ An intelligent web-based application for automatic blood cell classification usi
 
 ## 👥 Team Members
 
-| Role            | Name                          |
-| --------------- | ----------------------------- |
-| **Team Leader** | Rayapudi Anil Kumar           |
-| **Team Member** | Rebba Gopi                    |
-| **Team Member** | Sakhamuri Bharath Chandra Sai |
-| **Team Member** | Sane Sasikala                 |
+| Role            | Name                                     |
+| --------------- | -----------------------------            |
+| **Team Leader** | Manchikanti Chandra S S Lakshmi Narayana |
+| **Team Member** | Medidhi Bramarambika Devi                |
+| **Team Member** | Mutyala Hitesh                           |
+| **Team Member** | Nandam Rakesh Naga Durga Prasad          |
 
 ---
 
@@ -234,9 +234,9 @@ For questions or support, please reach out to the team members listed above.
 
 ## 📄 License
 
-This project is developed as part of the SmartBridge Long Internship Program 2025.
+This project is developed as part of the SmartBridge Long Internship Program 2026.
 
 ---
 
-**Last Updated:** February 17, 2026  
+**Last Updated:** February 19, 2026  
 **Status:** Active Development ✅
